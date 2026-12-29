@@ -20,7 +20,7 @@ pkgs.mkShell {
   packages = [
     pythonEnv
     pkgs.nix    # nix-instantiate (syntax check) and nix-env (package catalog)
-    pkgs.make
+    pkgs.cmake
     py.pkgs.pyinstaller   # make binary: single-file executable
     pkgs.zip
     pkgs.unzip
